@@ -1,310 +1,309 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Himanshu Chaurasiya – Senior WordPress Developer</title>
-<meta name="description" content="Portfolio of Himanshu Chaurasiya, a senior WordPress and WooCommerce developer with 5+ years of experience.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-/* ===== CHANGE COLORS HERE ===== */
-:root{
-  --bg:#0B1220; --card:#121B2E; --card2:#18233B; --line:#223051;
-  --text:#E6ECF8; --muted:#93A1BF; --accent:#22D3A6; --accent2:#7C8CFF; --on-accent:#06251D;
-  --font:"Poppins","Segoe UI",system-ui,sans-serif;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 var(--font);padding-bottom:env(safe-area-inset-bottom,0px)}
-a{color:inherit;text-decoration:none}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
-img{max-width:100%}
-.i{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.container{max-width:1120px;margin:0 auto;padding:0 24px}
-section{padding:80px 0}
-.title{text-align:center;margin:0 0 8px;font-size:clamp(1.9rem,4vw,2.5rem);font-weight:700;letter-spacing:-.01em}
-.kicker{text-align:center;color:var(--accent);font-weight:500;margin:0 0 6px}
-.sub{text-align:center;color:var(--muted);max-width:56ch;margin:0 auto 40px}
-
-header{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:600}
-.avatar{position:relative;overflow:hidden;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:var(--on-accent);font-weight:700;font-size:.9rem;flex:none}
-.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.links{display:flex;gap:22px;align-items:center;font-size:.9rem;color:var(--muted)}
-.links a:hover{color:var(--text)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:var(--on-accent);font-weight:600;font-size:.9rem;padding:9px 18px;border-radius:999px;border:0;cursor:pointer}
-.links .btn{color:var(--on-accent)}
-.btn:hover{filter:brightness(1.1)}
-.btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent);width:100%}
-.btn.ghost:hover{background:var(--accent);color:var(--on-accent)}
-
-.hero{text-align:center;padding:80px 0 72px;position:relative}
-.hero::before{content:"";position:absolute;inset:0 -20% auto;height:420px;background:radial-gradient(ellipse at 50% 0,rgba(34,211,166,.14),transparent 65%);pointer-events:none}
-.photo{position:relative;width:132px;height:132px;margin:0 auto 22px;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--accent),var(--accent2))}
-.photo span,.photo img{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;background:var(--card);font-size:2.6rem;font-weight:700;color:var(--accent);object-fit:cover}
-.photo img{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px)}
-.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.15;margin:8px 0 18px;font-weight:700;letter-spacing:-.02em;position:relative}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero p{max-width:60ch;margin:0 auto 32px;color:var(--muted);position:relative}
-.find{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:24px;position:relative}
-.find a{width:46px;height:46px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;color:var(--accent);transition:transform .15s,border-color .15s}
-.find a:hover{border-color:var(--accent);transform:translateY(-2px)}
-.find .i{width:20px;height:20px}
-.hero p.small,.small{font-size:.8rem;color:var(--muted);margin:0 0 10px}
-.chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;position:relative}
-.chips span{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 14px 5px 8px;font-size:.82rem}
-.chips img{width:18px;height:18px}
-
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:border-color .2s}
-.card:hover{border-color:var(--accent)}
-.ico{width:48px;height:48px;border-radius:12px;background:var(--card2);color:var(--accent);display:grid;place-items:center;margin-bottom:14px}
-.ico .i{width:24px;height:24px}
-.card h3{margin:0 0 8px;font-size:1.1rem}
-.card p{margin:0;color:var(--muted);font-size:.92rem}
-
-.about{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
-.about p{color:var(--muted);margin:0 0 16px}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center}
-.stat b{display:block;font-size:1.7rem;color:var(--accent);line-height:1.2}
-.stat span{font-size:.82rem;color:var(--muted)}
-
-.skills{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
-.skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 10px;text-align:center;font-size:.85rem;font-weight:500;transition:border-color .2s}
-.skill:hover{border-color:var(--accent)}
-.skill .lg{display:grid;place-items:center;width:48px;height:48px;margin:0 auto 10px;border-radius:12px;background:var(--card2);color:var(--accent2);font-weight:700;font-size:.85rem}
-.skill img{width:28px;height:28px}
-
-.resume{display:grid;grid-template-columns:1fr 1fr;gap:56px;position:relative}
-.resume::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(var(--accent),transparent)}
-.col h3{font-size:1.4rem;margin:0 0 20px;display:flex;align-items:center;gap:10px}
-.col h3 .i{color:var(--accent)}
-.item{margin-bottom:18px}
-.item .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px}
-.item h4{margin:0;font-size:1rem}
-.date{font-size:.78rem;color:var(--accent);background:var(--card2);border-radius:999px;padding:2px 12px;white-space:nowrap;align-self:flex-start}
-.item .org{color:var(--accent2);font-size:.85rem;margin:0 0 6px}
-
-.cat{display:flex;align-items:center;gap:10px;font-size:1.3rem;margin:48px 0 20px}
-.cat .i{color:var(--accent)}
-.proj{padding:0;overflow:hidden;display:flex;flex-direction:column}
-.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;display:grid;place-items:center;font-weight:700;font-size:1.2rem;color:rgba(255,255,255,.85);text-align:center;padding:10px;border-bottom:1px solid var(--line)}
-.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s}
-.proj:hover .thumb img{transform:scale(1.04)}
-.body{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
-.badge{align-self:flex-start;font-size:.7rem;font-weight:600;background:var(--card2);color:var(--accent);border-radius:6px;padding:1px 9px}
-.body h3{margin:2px 0 0;font-size:1.02rem}
-.body .tag{font-size:.78rem;color:var(--accent2);margin:0}
-.body p{font-size:.85rem;color:var(--muted);margin:0 0 12px;flex:1}
-
-footer{border-top:1px solid var(--line);text-align:center;padding:48px 0 40px;color:var(--muted);font-size:.9rem}
-footer h2{color:var(--text);margin:0 0 4px}
-footer .role{color:var(--accent);margin:0 0 14px}
-footer a{color:var(--text)}
-footer .find{margin:16px 0}
-
-@media (max-width:900px){.grid3{grid-template-columns:repeat(2,1fr)}.skills{grid-template-columns:repeat(3,1fr)}.about{grid-template-columns:1fr}}
-@media (max-width:700px){
-  .links a:not(.btn){display:none}
-  .grid3{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}
-  .resume{grid-template-columns:1fr;gap:32px}.resume::before{display:none}
-  section{padding:56px 0}.hero{padding:48px 0 48px}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Portfolio of Himanshu Chaurasiya — WordPress, PHP, WooCommerce, custom plugin development and backend solutions.">
+  <title>Himanshu Chaurasiya | WordPress & PHP Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#09111f; --surface:#101b2d; --surface-2:#15233a; --line:#24334d;
+      --text:#edf3ff; --muted:#9aa9c2; --accent:#28d6ad; --accent-2:#8b9cff;
+      --font:"DM Sans",system-ui,sans-serif; --heading:"Manrope",system-ui,sans-serif;
+      --radius:18px; --shadow:0 18px 55px rgba(0,0,0,.22);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.7 var(--font)}
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%}
+    button{font:inherit}
+    .container{width:min(1160px,calc(100% - 40px));margin-inline:auto}
+    .section{padding:88px 0}
+    .section-head{text-align:center;max-width:760px;margin:0 auto 42px}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.76rem;margin:0 0 10px}
+    h1,h2,h3,h4{font-family:var(--heading);line-height:1.2}
+    h2{font-size:clamp(2rem,4vw,2.7rem);margin:0 0 12px;letter-spacing:-.04em}
+    .section-head>p:last-child{color:var(--muted);margin:0}
+    .muted{color:var(--muted)}
+    .topbar{position:sticky;top:0;z-index:50;background:rgba(9,17,31,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(36,51,77,.8)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:10px;font-family:var(--heading);font-weight:800}
+    .brand-mark{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#061b17;background:linear-gradient(135deg,var(--accent),var(--accent-2))}
+    .nav-links{display:flex;align-items:center;gap:22px;color:var(--muted);font-size:.9rem}
+    .nav-links a:hover{color:var(--text)}
+    .nav-actions{display:flex;align-items:center;gap:10px}
+    .menu-toggle{display:none;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:10px;padding:9px 12px}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--accent);background:var(--accent);color:#06251d;padding:11px 18px;border-radius:999px;font-weight:800;font-size:.9rem;transition:.2s}
+    .button:hover{transform:translateY(-2px);filter:brightness(1.06)}
+    .button.outline{background:transparent;color:var(--accent)}
+    .button.small{padding:8px 14px;font-size:.82rem}
+    .hero{padding:100px 0 86px;text-align:center;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;inset:-150px 10% auto;height:480px;background:radial-gradient(ellipse,rgba(40,214,173,.15),transparent 68%);pointer-events:none}
+    .avatar{width:116px;height:116px;margin:0 auto 22px;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--accent),var(--accent-2));position:relative}
+    .avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;background:var(--surface)}
+    .hero h1{font-size:clamp(2.35rem,6vw,4.5rem);letter-spacing:-.055em;max-width:940px;margin:10px auto 18px}
+    .hero h1 span{color:var(--accent)}
+    .hero-copy{max-width:760px;margin:0 auto 28px;color:var(--muted);font-size:1.08rem}
+    .hero-actions,.socials,.chips{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap}
+    .socials{margin:25px 0}
+    .socials a{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:9px 14px;color:var(--muted);font-size:.88rem}
+    .socials a:hover{border-color:var(--accent);color:var(--accent)}
+    .chips span,.tag{display:inline-flex;align-items:center;border:1px solid var(--line);background:rgba(21,35,58,.75);color:#c7d3e8;border-radius:999px;padding:5px 11px;font-size:.77rem}
+    .about-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:44px;align-items:center}
+    .about-copy p{color:var(--muted);margin:0 0 16px}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+    .stat{background:var(--surface);border:1px solid var(--line);padding:22px;border-radius:15px;text-align:center}
+    .stat strong{display:block;color:var(--accent);font:800 1.8rem var(--heading)}
+    .stat span{color:var(--muted);font-size:.8rem}
+    .service-grid,.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service,.skill-card,.experience-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:23px}
+    .service-icon{width:46px;height:46px;border-radius:13px;background:var(--surface-2);display:grid;place-items:center;color:var(--accent);font-size:1.35rem;margin-bottom:15px}
+    .service h3{margin:0 0 8px;font-size:1.08rem}
+    .service p{color:var(--muted);font-size:.91rem;margin:0}
+    .skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .skill-group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+    .skill-group h3{font-size:1rem;margin:0 0 15px}
+    .skill-grid{grid-template-columns:repeat(3,1fr);gap:9px}
+    .skill-card{text-align:center;padding:12px 8px;border-radius:12px;font-size:.83rem;color:#d5def0}
+    .skill-card b{display:block;color:var(--accent);font-size:1.1rem;margin-bottom:3px}
+    .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .experience-card h3{margin:0 0 7px;font-size:1rem}
+    .experience-card .company{color:var(--accent-2);font-size:.88rem;margin:0 0 4px}
+    .experience-card .period{color:var(--accent);font-size:.78rem;margin:0 0 12px}
+    .experience-card p:last-child{margin:0;color:var(--muted);font-size:.88rem}
+    .project-section{padding:82px 0 10px}
+    .category-head{display:flex;align-items:center;gap:17px;margin:0 0 23px;padding:17px 19px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(100deg,rgba(21,35,58,.96),rgba(16,27,45,.82));}
+    .category-art{width:72px;height:58px;border-radius:12px;display:grid;place-items:center;flex:none;overflow:hidden;background:linear-gradient(135deg,rgba(40,214,173,.2),rgba(139,156,255,.22));border:1px solid rgba(40,214,173,.2)}
+    .category-art svg{width:35px;height:35px;stroke:var(--accent);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .category-head h3{font-size:1.22rem;margin:0 0 3px}
+    .category-head p{font-size:.83rem;color:var(--muted);margin:0}
+    .project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:56px}
+    .project-card{background:var(--surface);border:1px solid var(--line);border-radius:17px;overflow:hidden;display:flex;flex-direction:column;min-width:0;transition:transform .22s,border-color .22s}
+    .project-card:hover{transform:translateY(-4px);border-color:rgba(40,214,173,.65)}
+    .project-image{height:205px;position:relative;overflow:hidden;background:linear-gradient(135deg,#173c49,#182747);border-bottom:1px solid var(--line)}
+    .project-image img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .35s}
+    .project-card:hover .project-image img{transform:scale(1.035)}
+    .image-label{position:absolute;left:12px;bottom:12px;background:rgba(5,12,23,.78);border:1px solid rgba(255,255,255,.13);border-radius:7px;padding:5px 9px;font-size:.72rem;color:#eaf2ff;backdrop-filter:blur(8px)}
+    .project-content{padding:19px;display:flex;flex-direction:column;flex:1}
+    .project-content .tag{align-self:flex-start;margin-bottom:10px;color:var(--accent)}
+    .project-content h4{font-size:1.08rem;margin:0 0 8px}
+    .project-content p{font-size:.88rem;color:var(--muted);margin:0 0 13px}
+    .project-content .tech{font-size:.77rem;color:#bdc9dd;margin-top:auto;padding-top:8px}
+    .project-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .text-link{font-size:.83rem;color:var(--accent);font-weight:700}
+    .text-link:hover{text-decoration:underline}
+    .note{padding:16px 18px;border:1px dashed #425575;border-radius:13px;color:var(--muted);font-size:.88rem;background:rgba(16,27,45,.55);margin:0 0 28px}
+    .case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:55px}
+    .case-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+    .case-card .project-image{height:165px}
+    .case-body{padding:17px}
+    .case-body h4{margin:0 0 7px;font-size:1rem}
+    .case-body p{margin:0;color:var(--muted);font-size:.85rem}
+    .github-panel{background:linear-gradient(120deg,rgba(40,214,173,.1),rgba(139,156,255,.09));border:1px solid var(--line);border-radius:22px;padding:28px;margin-top:22px}
+    .github-panel h3{margin:0 0 8px;font-size:1.3rem}
+    .github-panel p{color:var(--muted);margin:0 0 17px}
+    .contact{text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:42px 24px}
+    .contact p{color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.83rem;text-align:center;margin-top:80px}
+    .small-note{font-size:.76rem;color:#8292ad}
+    @media(max-width:900px){.project-grid,.case-grid{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:1fr}.service-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:700px){
+      .container{width:min(100% - 28px,1160px)}.nav{height:64px}.menu-toggle{display:block}
+      .nav-links{display:none;position:absolute;top:64px;left:0;right:0;padding:18px 22px 22px;background:#0d1728;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:14px}
+      .nav-links.open{display:flex}.nav-actions .button{display:none}
+      .hero{padding:70px 0 60px}.hero h1{font-size:2.45rem}
+      .section{padding:65px 0}.about-grid,.skill-groups{grid-template-columns:1fr}
+      .service-grid,.project-grid,.case-grid{grid-template-columns:1fr}
+      .category-head{align-items:flex-start}.category-art{width:58px;height:54px}
+      .project-image{height:220px}.stats{gap:9px}.stat{padding:16px 10px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
 </head>
 <body>
-
-<!-- Icon set -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
-  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></symbol>
-  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></symbol>
-  <symbol id="i-zap" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
-  <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></symbol>
-  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
-  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
-  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
-  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
-  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></symbol>
-  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></symbol>
-  <symbol id="i-link" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></symbol>
-  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
-</svg>
-
-<header>
+<header class="topbar">
   <div class="container nav">
-    <a class="brand" href="#home">
-      <span class="avatar">H<img src="https://github.com/himanshuchaurasiya.png?size=80" alt="" onerror="this.remove()"></span>Himanshu
-    </a>
-    <nav class="links" aria-label="Main">
-      <a href="#home">Home</a><a href="#about">About</a><a href="#features">Services</a><a href="#skills">Skills</a><a href="#resume">Experience</a><a href="#projects">Projects</a>
-      <a class="btn" href="cv.pdf" download><svg class="i"><use href="#i-download"/></svg>Download CV</a>
+    <a class="brand" href="#home"><span class="brand-mark">HC</span> Himanshu Chaurasiya</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu ☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+      <a href="#projects">Projects</a><a href="#technical-work">Technical Work</a><a href="#contact">Contact</a>
     </nav>
+    <div class="nav-actions"><a class="button small" href="https://github.com/himanshuchaurasiya" target="_blank" rel="noopener">GitHub Profile ↗</a></div>
   </div>
 </header>
 
 <main id="home">
-  <div class="container hero">
-    <!-- Profile photo: uses your GitHub photo. To use another one, upload images/profile.jpg and change the src below. -->
-    <div class="photo"><span>H</span><img src="https://github.com/himanshuchaurasiya.png?size=300" alt="Himanshu Chaurasiya" onerror="this.remove()"></div>
-    <p class="kicker">Welcome to my world</p>
-    <h1>Hi, I’m <em>Himanshu Chaurasiya</em>, a WordPress Developer.</h1>
-    <p>I’m a senior WordPress developer with 5+ years of experience building custom themes, plugins, and WooCommerce stores that are fast, scalable, and easy to use.</p>
-    <p class="small">Find me on</p>
-    <div class="find">
-      <a href="tel:+916306563967" aria-label="Phone"><svg class="i"><use href="#i-phone"/></svg></a>
-      <a href="mailto:himanshuchaurasia195@gmail.com" aria-label="Email"><svg class="i"><use href="#i-mail"/></svg></a>
-      <a href="https://linkedin.com/in/your-linkedin" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
-      <a href="https://github.com/himanshuchaurasiya" aria-label="GitHub"><svg class="i"><use href="#i-github"/></svg></a>
-    </div>
-    <p class="small">Best skills on</p>
-    <div class="chips" id="chips"></div>
-  </div>
-
-  <section id="about"><div class="container">
-    <p class="kicker">About me</p>
-    <h2 class="title">Who I Am</h2>
-    <p class="sub">Developer, problem solver, and mentor.</p>
-    <div class="about">
-      <div>
-        <p>I am a senior WordPress developer based in Delhi. Since 2020 I have worked on advanced WordPress and WooCommerce projects, including custom hooks, filters, shortcodes, and tailor-made features.</p>
-        <p>I work with PHP, JavaScript, and MySQL, and I care about speed, clean code, and a smooth user experience. I am comfortable with Git workflows and agile teams that use Jira, and I enjoy guiding junior developers.</p>
-        <p>I speak Hindi and English, and I am open to freelance work and new roles.</p>
+  <section class="hero">
+    <div class="container">
+      <div class="avatar"><img src="https://github.com/himanshuchaurasiya.png?size=300" alt="Himanshu Chaurasiya" onerror="this.style.display='none'"></div>
+      <p class="eyebrow">WordPress · PHP · WooCommerce</p>
+      <h1>Hi, I'm <span>Himanshu Chaurasiya</span>.<br> I build custom WordPress solutions.</h1>
+      <p class="hero-copy">WordPress and PHP developer with 5+ years of experience working on custom functionality, WooCommerce stores, plugin development, integrations and website optimization.</p>
+      <div class="hero-actions">
+        <a class="button" href="#projects">Explore my work ↓</a>
+        <a class="button outline" href="mailto:himanshuchaurasia195@gmail.com">Contact me</a>
       </div>
-      <div class="stats">
-        <div class="stat"><b>5+</b><span>Years of experience</span></div>
-        <div class="stat"><b>20+</b><span>Projects delivered</span></div>
-        <div class="stat"><b>3</b><span>Companies</span></div>
-        <div class="stat"><b>Award</b><span>Best Performance</span></div>
+      <div class="socials">
+        <a href="https://github.com/himanshuchaurasiya" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="mailto:himanshuchaurasia195@gmail.com">Email</a>
+        <a href="tel:+916306563967">Phone</a>
       </div>
+      <div class="chips"><span>WordPress</span><span>PHP</span><span>WooCommerce</span><span>Custom Plugins</span><span>REST APIs</span></div>
     </div>
-  </div></section>
+  </section>
 
-  <section id="features"><div class="container">
-    <p class="kicker">Services</p>
-    <h2 class="title">What I Do</h2>
-    <p class="sub">Websites and online stores built around your business goals.</p>
-    <div class="grid3">
-      <div class="card"><div class="ico"><svg class="i"><use href="#i-code"/></svg></div><h3>WordPress Development</h3><p>I build and manage WordPress websites with clean code, responsive layouts, and a smooth experience for your visitors.</p></div>
-      <div class="card"><div class="ico"><svg class="i"><use href="#i-cart"/></svg></div><h3>WooCommerce Development</h3><p>Custom product pages, carts, checkout flows, and payment options that turn visitors into customers.</p></div>
-      <div class="card"><div class="ico"><svg class="i"><use href="#i-box"/></svg></div><h3>Custom Themes &amp; Plugins</h3><p>I create and customize themes and plugins with custom hooks, filters, and shortcodes to match your exact needs.</p></div>
-      <div class="card"><div class="ico"><svg class="i"><use href="#i-zap"/></svg></div><h3>Performance &amp; SEO</h3><p>Faster loading through caching, code cleanup, and image optimization, plus SEO best practices for better ranking.</p></div>
-      <div class="card"><div class="ico"><svg class="i"><use href="#i-layout"/></svg></div><h3>Page Builders</h3><p>Responsive, good-looking layouts built with Elementor and WP Bakery, tailored to client requirements.</p></div>
-      <div class="card"><div class="ico"><svg class="i"><use href="#i-tool"/></svg></div><h3>Maintenance &amp; Fixes</h3><p>I troubleshoot technical issues, handle updates, and keep your site secure and running smoothly.</p></div>
-    </div>
-  </div></section>
-
-  <section id="skills"><div class="container">
-    <h2 class="title">My Skills</h2>
-    <p class="sub">Tools and technologies I use every day.</p>
-    <div class="skills" id="skillGrid"></div>
-  </div></section>
-
-  <section id="resume"><div class="container">
-    <p class="kicker">Over 5+ years of experience</p>
-    <h2 class="title">My Experience</h2>
-    <p class="sub">Where I have worked and what I have achieved.</p>
-    <div class="resume">
-      <div class="col">
-        <h3><svg class="i"><use href="#i-brief"/></svg>Work Experience</h3>
-        <div class="card item"><div class="row"><h4>Senior WordPress Developer</h4><span class="date">Dec 2022 – Present</span></div><p class="org">ThinkBiz Solutions Pvt Ltd, Noida</p><p>Build and customize WordPress and WooCommerce websites, create custom functionality, resolve technical issues, handle maintenance, and train and guide junior developers.</p></div>
-        <div class="card item"><div class="row"><h4>Analyst Programmer</h4><span class="date">Nov 2021 – Dec 2022</span></div><p class="org">EbizOn Netinfo Pvt. Ltd, Noida</p><p>Developed and maintained WordPress websites, built custom themes and plugins, and handled client meetings.</p></div>
-        <div class="card item"><div class="row"><h4>WordPress Developer</h4><span class="date">Nov 2020 – Nov 2021</span></div><p class="org">Synergy Top Softlab Pvt. Ltd, Indore</p><p>Developed and customized WordPress plugins and built strong skills in PHP, WooCommerce, JavaScript, and Ajax.</p></div>
-      </div>
-      <div class="col">
-        <h3><svg class="i"><use href="#i-award"/></svg>Achievements</h3>
-        <div class="card item"><div class="row"><h4>Best Performance Award</h4></div><p>Recognized for managing multiple projects at the same time, meeting deadlines, and handling client communication.</p></div>
-        <div class="card item"><div class="row"><h4>Direct client appreciation</h4></div><p>Earned praise straight from clients, which was acknowledged by management.</p></div>
-        <div class="card item"><div class="row"><h4>How I work</h4></div><p>Git-based workflows, Jira-driven planning, and unit testing to catch bugs early and keep code quality high.</p></div>
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">About me</p><h2>Development beyond page building</h2><p>I focus on building, extending and maintaining WordPress-powered products and business websites.</p></div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>I have worked on WordPress and WooCommerce projects involving custom PHP functionality, plugin customization, dynamic forms, pricing logic, API integrations and troubleshooting.</p>
+          <p>My work includes extending existing plugin functionality, developing custom solutions around client requirements, and maintaining live websites. I also work with JavaScript, AJAX, MySQL, Git and common WordPress development tools.</p>
+          <p class="small-note">Project descriptions on this website are limited to the work and details supplied for this portfolio. More detailed case studies will be added as supporting screenshots and implementation notes are prepared.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>5+</strong><span>Years of experience</span></div>
+          <div class="stat"><strong>PHP</strong><span>Core development language</span></div>
+          <div class="stat"><strong>WP</strong><span>WordPress & WooCommerce</span></div>
+          <div class="stat"><strong>Custom</strong><span>Plugins & integrations</span></div>
+        </div>
       </div>
     </div>
-  </div></section>
+  </section>
 
-  <section id="projects"><div class="container">
-    <h2 class="title">My Projects</h2>
-    <p class="sub">A few highlights from 20+ projects.</p>
-    <div id="projectList"></div>
-  </div></section>
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">Technical toolkit</p><h2>Skills & technologies</h2><p>Grouped by the kind of work they support.</p></div>
+      <div class="skill-groups">
+        <div class="skill-group"><h3>WordPress ecosystem</h3><div class="skill-grid">
+          <div class="skill-card"><b>WP</b>WordPress</div><div class="skill-card"><b>WC</b>WooCommerce</div><div class="skill-card"><b>ACF</b>Custom Fields</div><div class="skill-card"><b>CPT</b>Post Types</div><div class="skill-card"><b>API</b>WP REST API</div><div class="skill-card"><b>PLG</b>Plugin Development</div>
+        </div></div>
+        <div class="skill-group"><h3>Programming & database</h3><div class="skill-grid">
+          <div class="skill-card"><b>PHP</b>PHP</div><div class="skill-card"><b>JS</b>JavaScript</div><div class="skill-card"><b>JQ</b>jQuery / AJAX</div><div class="skill-card"><b>SQL</b>MySQL</div><div class="skill-card"><b>HTML</b>HTML5</div><div class="skill-card"><b>CSS</b>CSS3</div>
+        </div></div>
+        <div class="skill-group"><h3>Tools & workflow</h3><div class="skill-grid">
+          <div class="skill-card"><b>Git</b>Git</div><div class="skill-card"><b>GH</b>GitHub</div><div class="skill-card"><b>Jira</b>Jira</div><div class="skill-card"><b>PM</b>Postman*</div><div class="skill-card"><b>EL</b>Elementor*</div><div class="skill-card"><b>WB</b>WPBakery*</div>
+        </div></div>
+        <div class="skill-group"><h3>Backend learning / expansion</h3><div class="skill-grid">
+          <div class="skill-card"><b>Node</b>Node.js*</div><div class="skill-card"><b>EXP</b>Express*</div><div class="skill-card"><b>SQL</b>MySQL APIs*</div><div class="skill-card"><b>API</b>REST concepts</div>
+        </div><p class="small-note">*Confirm proficiency and hands-on project evidence before publishing these as established skills. Remove any tool you have not used.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">Career</p><h2>Professional experience</h2><p>Experience details retained from your existing portfolio draft. Please verify dates and role descriptions before publishing.</p></div>
+      <div class="timeline">
+        <article class="experience-card"><h3>Senior WordPress Developer</h3><p class="company">ThinkBiz Solutions Pvt. Ltd. · Noida</p><p class="period">Dec 2022 – Present</p><p>WordPress and WooCommerce development, custom functionality, technical troubleshooting, website maintenance and guidance for junior developers.</p></article>
+        <article class="experience-card"><h3>Analyst Programmer</h3><p class="company">EbizOn Netinfo Pvt. Ltd. · Noida</p><p class="period">Nov 2021 – Dec 2022</p><p>WordPress website development and maintenance, custom theme and plugin work, and client coordination.</p></article>
+        <article class="experience-card"><h3>WordPress Developer</h3><p class="company">Synergy Top Softlab Pvt. Ltd. · Indore</p><p class="period">Nov 2020 – Nov 2021</p><p>WordPress customization and development, with hands-on work in PHP, WooCommerce, JavaScript and AJAX.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">Selected work</p><h2>Projects & development work</h2><p>A selection of client websites and custom development projects. Live-site screenshots are loaded from the linked websites; replace them with approved project screenshots for a more reliable presentation.</p></div>
+
+      <div class="category-head"><div class="category-art"><svg viewBox="0 0 48 48"><path d="M8 12h32v25H8zM8 19h32M17 12v25M25 12v25M33 12v25"/><path d="M13 7h22"/></svg></div><div><h3>Custom Development & Complex Functionality</h3><p>Custom business logic, plugin extension and PHP-based systems.</p></div></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-image"><img src="https://image.thum.io/get/width/1100/crop/700/noanimate/https://p2wdemo.store/internal/tmc-dev/new" alt="TMC beauty booking platform screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1100&q=80'"><span class="image-label">Custom plugin development</span></div><div class="project-content"><span class="tag">WordPress · LatePoint</span><h4>TMC – Beauty Booking Platform</h4><p>Beauty-services booking project built on LatePoint and extended through custom code and plugin-level customization of core functionality.</p><p class="tech">Focus: booking workflow · plugin customization · custom PHP</p><div class="project-links"><a class="text-link" href="https://p2wdemo.store/internal/tmc-dev/new" target="_blank" rel="noopener">View project ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1100&q=80" alt="Technical drawing and estimation system visual" loading="lazy"><span class="image-label">Custom PHP system</span></div><div class="project-content"><span class="tag">PHP · Estimation System</span><h4>Security Drawing Estimation System</h4><p>Developed a PHP-based estimation system with three drawing categories, dynamic form fields and option-based pricing. Client-specific pricing rules calculate estimates from selected options and quantities.</p><p class="tech">Confirmed technology: PHP · JavaScript / HTML / CSS to be confirmed</p><div class="project-links"><span class="small-note">Custom client project · no public demo supplied</span></div></div></article>
+      </div>
+
+      <div class="category-head"><div class="category-art"><svg viewBox="0 0 48 48"><path d="M5 8h5l4 23h22l5-16H12"/><circle cx="18" cy="38" r="3"/><circle cx="34" cy="38" r="3"/><path d="M18 15h15M25.5 8v14"/></svg></div><div><h3>WooCommerce Projects</h3><p>Online stores and e-commerce websites.</p></div></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-image"><img src="https://image.thum.io/get/width/1100/crop/700/noanimate/https://degraffstablesmarketplace.com/" alt="DeGraff Stables Marketplace website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1534307670207-6a3c8b4c1f7a?auto=format&fit=crop&w=1100&q=80'"><span class="image-label">E-commerce</span></div><div class="project-content"><span class="tag">WooCommerce</span><h4>DeGraff Stables Marketplace</h4><p>Equestrian marketplace website. Add your exact contribution here, such as store setup, theme customization, product workflows or custom functionality.</p><p class="tech">WooCommerce · WordPress</p><div class="project-links"><a class="text-link" href="https://degraffstablesmarketplace.com/" target="_blank" rel="noopener">Visit website ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://image.thum.io/get/width/1100/crop/700/noanimate/https://hookah-filters.com/contact-us/" alt="Hookah Filters website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=1100&q=80'"><span class="image-label">Store / contact experience</span></div><div class="project-content"><span class="tag">WooCommerce</span><h4>Hookah Filters</h4><p>WooCommerce website. The supplied URL is its contact page; add details of the specific development or customization you handled.</p><p class="tech">WooCommerce · WordPress</p><div class="project-links"><a class="text-link" href="https://hookah-filters.com/contact-us/" target="_blank" rel="noopener">View contact page ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://image.thum.io/get/width/1100/crop/700/noanimate/https://northcharge.ca/" alt="NorthCharge website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1100&q=80'"><span class="image-label">EV charging store</span></div><div class="project-content"><span class="tag">WooCommerce</span><h4>NorthCharge</h4><p>Electric-vehicle charging solutions website with product and business-focused sections. Add the custom work you personally completed.</p><p class="tech">WooCommerce · WordPress</p><div class="project-links"><a class="text-link" href="https://northcharge.ca/" target="_blank" rel="noopener">Visit website ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://image.thum.io/get/width/1100/crop/700/noanimate/https://goldtreecoffee.com/" alt="Goldtree Coffee website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1100&q=80'"><span class="image-label">Online store</span></div><div class="project-content"><span class="tag">WooCommerce</span><h4>Goldtree Coffee</h4><p>WooCommerce project. Add the products, checkout, subscription, design or custom functionality you worked on.</p><p class="tech">WooCommerce · WordPress</p><div class="project-links"><a class="text-link" href="https://goldtreecoffee.com/" target="_blank" rel="noopener">Visit website ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://image.thum.io/get/width/1100/crop/700/noanimate/https://ciphertech.ae/" alt="Ciphertech website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1100&q=80'"><span class="image-label">Business website</span></div><div class="project-content"><span class="tag">WooCommerce – confirm</span><h4>Ciphertech</h4><p>Listed under your WooCommerce work. Please confirm whether this is a WooCommerce store or a WordPress business website before final publication.</p><p class="tech">Platform classification to confirm</p><div class="project-links"><a class="text-link" href="https://ciphertech.ae/" target="_blank" rel="noopener">Visit website ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://image.thum.io/get/width/1100/crop/700/noanimate/https://cannablooms.com/" alt="Canna Blooms website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=1100&q=80'"><span class="image-label">E-commerce</span></div><div class="project-content"><span class="tag">WooCommerce – confirm</span><h4>Canna Blooms</h4><p>Listed under your WooCommerce work. Confirm the platform and describe the development tasks you personally handled.</p><p class="tech">Platform classification to confirm</p><div class="project-links"><a class="text-link" href="https://cannablooms.com/" target="_blank" rel="noopener">Visit website ↗</a></div></div></article>
+      </div>
+
+      <div class="category-head"><div class="category-art"><svg viewBox="0 0 48 48"><rect x="7" y="7" width="34" height="34" rx="4"/><path d="M7 17h34M17 17v24M25 17v24M33 17v24"/></svg></div><div><h3>WordPress Websites</h3><p>Additional client websites and WordPress implementation work.</p></div></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-image"><img src="https://image.thum.io/get/width/1100/crop/700/noanimate/https://qazisolicitors.com/" alt="Qazi and Co Solicitors website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1100&q=80'"><span class="image-label">Professional services</span></div><div class="project-content"><span class="tag">WordPress</span><h4>Qazi & Co Solicitors</h4><p>Solicitors' website with legal-service information, team content and enquiry journeys. Add the specific WordPress development work you delivered.</p><p class="tech">WordPress · custom website work</p><div class="project-links"><a class="text-link" href="https://qazisolicitors.com/" target="_blank" rel="noopener">Visit website ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1100&q=80" alt="Fine art gallery visual" loading="lazy"><span class="image-label">Client website</span></div><div class="project-content"><span class="tag">WordPress · URL pending</span><h4>Campins Fine Art</h4><p>WordPress project supplied by you. Add the live URL and the specific development or customization you completed.</p><p class="tech">WordPress · details to be added</p></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1100&q=80" alt="Restaurant website visual" loading="lazy"><span class="image-label">Client website</span></div><div class="project-content"><span class="tag">WordPress · URL pending</span><h4>Karara Grill</h4><p>WordPress project supplied by you. Add the live URL and your individual contribution.</p><p class="tech">WordPress · details to be added</p></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=80" alt="Landscaping outdoor visual" loading="lazy"><span class="image-label">Client website</span></div><div class="project-content"><span class="tag">WordPress · URL pending</span><h4>Mighty Mounds</h4><p>WordPress project supplied by you. Add the live URL and the work you personally handled.</p><p class="tech">WordPress · details to be added</p></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1100&q=80" alt="Business consulting visual" loading="lazy"><span class="image-label">Client website</span></div><div class="project-content"><span class="tag">WordPress · URL pending</span><h4>MDR Consultants</h4><p>WordPress project supplied by you. Add the live URL and your implementation details.</p><p class="tech">WordPress · details to be added</p></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1100&q=80" alt="Property maintenance building visual" loading="lazy"><span class="image-label">Client website</span></div><div class="project-content"><span class="tag">WordPress · URL pending</span><h4>EA Property Maintenance</h4><p>WordPress project supplied by you. Add the live URL and your contribution.</p><p class="tech">WordPress · details to be added</p></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1100&q=80" alt="Wellness and massage visual" loading="lazy"><span class="image-label">Client website</span></div><div class="project-content"><span class="tag">WordPress · URL pending</span><h4>American Massage</h4><p>WordPress project supplied by you. Add the live URL and the functionality you developed.</p><p class="tech">WordPress · details to be added</p></div></article>
+      </div>
+
+      <div class="category-head"><div class="category-art"><svg viewBox="0 0 48 48"><path d="M8 8h32v32H8zM16 16h16v16H16zM4 24h4M40 24h4M24 4v4M24 40v4"/></svg></div><div><h3>Custom WordPress Plugin Development</h3><p>Independent plugin repositories and custom functionality.</p></div></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-image"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1100&q=80" alt="Review and rewards concept" loading="lazy"><span class="image-label">GitHub repository</span></div><div class="project-content"><span class="tag">WooCommerce Plugin</span><h4>Review Reward for WooCommerce</h4><p>Plugin project focused on a post-purchase review and reward workflow. Review the repository README for the exact implemented functionality before expanding this description.</p><p class="tech">WordPress · WooCommerce · PHP</p><div class="project-links"><a class="text-link" href="https://github.com/himanshuchaurasiya/Review-Reward-for-WooCommerce-Plugin" target="_blank" rel="noopener">GitHub repository ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://images.unsplash.com/photo-1557200134-90327ee9fafa?auto=format&fit=crop&w=1100&q=80" alt="Contact form concept" loading="lazy"><span class="image-label">GitHub repository</span></div><div class="project-content"><span class="tag">WordPress Plugin</span><h4>Custom Contact Form</h4><p>Custom contact form plugin. Add details of form fields, validation, email handling, spam protection and any AJAX functionality actually implemented.</p><p class="tech">WordPress · PHP</p><div class="project-links"><a class="text-link" href="https://github.com/himanshuchaurasiya/Custom-Contact-Form" target="_blank" rel="noopener">GitHub repository ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1100&q=80" alt="Login authentication code concept" loading="lazy"><span class="image-label">GitHub repository</span></div><div class="project-content"><span class="tag">WordPress Plugin</span><h4>Login With Ajax</h4><p>AJAX-based login plugin project. Add details about authentication flow, validation, error handling and security measures from the current source.</p><p class="tech">WordPress · PHP · AJAX</p><div class="project-links"><a class="text-link" href="https://github.com/himanshuchaurasiya/Login-With-Ajax" target="_blank" rel="noopener">GitHub repository ↗</a></div></div></article>
+        <article class="project-card"><div class="project-image"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1100&q=80" alt="Attendance management concept" loading="lazy"><span class="image-label">GitHub repository</span></div><div class="project-content"><span class="tag">WordPress Plugin</span><h4>WP Attendance</h4><p>Attendance plugin project. Add the user roles, attendance records, admin screens, reports and data storage details that are present in the repository.</p><p class="tech">WordPress · PHP</p><div class="project-links"><a class="text-link" href="https://github.com/himanshuchaurasiya/Wp-Attendence" target="_blank" rel="noopener">GitHub repository ↗</a></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="technical-work">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">Technical case studies</p><h2>Optimization & security work</h2><p>Operational work that demonstrates troubleshooting and maintenance experience.</p></div>
+      <div class="category-head"><div class="category-art"><svg viewBox="0 0 48 48"><path d="M6 36h36M10 30l8-9 7 5 13-16"/><path d="M31 10h7v7"/></svg></div><div><h3>Website Performance Improvements</h3><p>Performance-focused work on WordPress and Shopify websites.</p></div></div>
+      <div class="case-grid">
+        <article class="case-card"><div class="project-image"><img src="https://image.thum.io/get/width/1000/crop/600/noanimate/https://www.diamondsdubai.ae/" alt="Diamonds Dubai website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1000&q=80'"></div><div class="case-body"><h4>Diamonds Dubai</h4><p>WordPress performance improvement work. Add measured before-and-after PageSpeed or Core Web Vitals results when available.</p><p class="project-links"><a class="text-link" href="https://www.diamondsdubai.ae/" target="_blank" rel="noopener">Visit website ↗</a></p></div></article>
+        <article class="case-card"><div class="project-image"><img src="https://image.thum.io/get/width/1000/crop/600/noanimate/https://allsportstrophies.co.uk/" alt="All Sports Trophies website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1000&q=80'"></div><div class="case-body"><h4>All Sports Trophies</h4><p>Shopify performance improvement work. Add the exact optimizations and measured results before publishing a detailed case study.</p><p class="project-links"><a class="text-link" href="https://allsportstrophies.co.uk/" target="_blank" rel="noopener">Visit website ↗</a></p></div></article>
+      </div>
+
+      <div class="category-head"><div class="category-art"><svg viewBox="0 0 48 48"><path d="M24 5l16 6v11c0 10-7 17-16 21C15 39 8 32 8 22V11z"/><path d="M17 24l5 5 10-11"/></svg></div><div><h3>WordPress Malware Cleanup & Remediation</h3><p>Website security cleanup tasks and remediation work.</p></div></div>
+      <div class="case-grid">
+        <article class="case-card"><div class="project-image"><img src="https://image.thum.io/get/width/1000/crop/600/noanimate/https://camcrewproduction.com/" alt="Cam Crew Productions website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1000&q=80'"></div><div class="case-body"><h4>Cam Crew Production</h4><p>Malware cleanup and remediation work. Describe the affected files, database findings and actions you personally completed.</p><p class="project-links"><a class="text-link" href="https://camcrewproduction.com/" target="_blank" rel="noopener">Visit website ↗</a></p></div></article>
+        <article class="case-card"><div class="project-image"><img src="https://image.thum.io/get/width/1000/crop/600/noanimate/https://canadacustomcalendars.com/" alt="Canada Custom Calendars website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1000&q=80'"></div><div class="case-body"><h4>Canada Custom Calendars</h4><p>Malware cleanup work. Specify which database and file-level tasks were completed and any hosting access limitations.</p><p class="project-links"><a class="text-link" href="https://canadacustomcalendars.com/" target="_blank" rel="noopener">Visit website ↗</a></p></div></article>
+        <article class="case-card"><div class="project-image"><img src="https://image.thum.io/get/width/1000/crop/600/noanimate/https://oshaccredited.com/" alt="OSH Accredited website screenshot" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&q=80'"></div><div class="case-body"><h4>OSH Accredited</h4><p>Malware resolution work. Add the exact remediation steps and verification performed.</p><p class="project-links"><a class="text-link" href="https://oshaccredited.com/" target="_blank" rel="noopener">Visit website ↗</a></p></div></article>
+      </div>
+
+      <div class="category-head"><div class="category-art"><svg viewBox="0 0 48 48"><path d="M8 8h32v23H8zM18 40h12M24 31v9"/><path d="M15 16h18M15 22h12"/></svg></div><div><h3>API & Backend Development</h3><p>Reserved for documented API projects and working code samples.</p></div></div>
+      <div class="note">This section is intentionally not populated with invented projects. Add your WordPress REST API implementation and Node.js + MySQL API once the endpoints, authentication, data model and source code are ready to demonstrate.</div>
+
+      <div class="category-head"><div class="category-art"><svg viewBox="0 0 48 48"><rect x="6" y="8" width="36" height="32" rx="3"/><path d="M6 17h36M14 13h1M19 13h1M14 24h20M14 30h14"/></svg></div><div><h3>Page Builder Development</h3><p>Elementor and WPBakery work can be added after the specific projects and contributions are confirmed.</p></div></div>
+      <div class="note">Builder-based client projects are not listed yet because their URLs and your individual contributions have not been supplied.</div>
+
+      <div class="github-panel">
+        <h3>Explore my code on GitHub</h3>
+        <p>Browse the plugin repositories and follow upcoming backend/API projects.</p>
+        <a class="button" href="https://github.com/himanshuchaurasiya" target="_blank" rel="noopener">Open GitHub profile ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact">
+        <p class="eyebrow">Get in touch</p><h2>Let's discuss a project</h2>
+        <p>For WordPress development, WooCommerce customization, plugin work or backend projects.</p>
+        <div class="hero-actions"><a class="button" href="mailto:himanshuchaurasia195@gmail.com">Email me</a><a class="button outline" href="https://github.com/himanshuchaurasiya" target="_blank" rel="noopener">GitHub profile</a></div>
+        <p class="small-note">Email: himanshuchaurasia195@gmail.com · Phone: +91 63065 63967</p>
+      </div>
+    </div>
+  </section>
 </main>
-
-<footer>
-  <div class="container">
-    <h2>Himanshu Chaurasiya</h2>
-    <p class="role">Senior WordPress Developer</p>
-    <p>I’m open to freelance work and full-time roles. Connect with me by call or email.</p>
-    <div class="find">
-      <a href="tel:+916306563967" aria-label="Phone"><svg class="i"><use href="#i-phone"/></svg></a>
-      <a href="mailto:himanshuchaurasia195@gmail.com" aria-label="Email"><svg class="i"><use href="#i-mail"/></svg></a>
-      <a href="https://linkedin.com/in/your-linkedin" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
-      <a href="https://github.com/himanshuchaurasiya" aria-label="GitHub"><svg class="i"><use href="#i-github"/></svg></a>
-    </div>
-    <p>Phone: <a href="tel:+916306563967">+91 63065 63967</a><br>Email: <a href="mailto:himanshuchaurasia195@gmail.com">himanshuchaurasia195@gmail.com</a></p>
-    <p>© 2026. All rights reserved by Himanshu Chaurasiya.</p>
-  </div>
-</footer>
+<footer><div class="container">© <span id="year"></span> Himanshu Chaurasiya. Built with HTML, CSS and JavaScript.</div></footer>
 
 <script>
-/* ===== EDIT YOUR CONTENT HERE ===== */
-
-/* Logo helpers: dv() = Devicon colored logo, si() = Simple Icons logo in a chosen color */
-function dv(n){return "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/"+n+"/"+n+"-original.svg"}
-function si(s,c){return "https://cdn.simpleicons.org/"+s+"/"+c}
-
-/* Skills: name, short fallback text, logo URL */
-var skills=[
-["WordPress","Wp",dv("wordpress")],["WooCommerce","Wc",si("woocommerce","A77BC0")],["PHP","Ph",dv("php")],
-["JavaScript","Js",dv("javascript")],["jQuery","jQ",dv("jquery")],["MySQL","My",dv("mysql")],
-["Elementor","El",si("elementor","E2498A")],["HTML5","H5",dv("html5")],["CSS3","C3",dv("css3")],
-["Git","Gt",dv("git")],["Jira","Ji",si("jira","4C9AFF")],["GitHub","Gh",si("github","E6ECF8")]
-];
-var chips=[["WordPress",dv("wordpress")],["WooCommerce",si("woocommerce","A77BC0")],["PHP",dv("php")],["Elementor",si("elementor","E2498A")]];
-
-/* Projects: group, name, tag line, description, link, screenshot (optional).
-   Leave the screenshot as "" to get an automatic live screenshot of the link.
-   For your own image, upload it to the images folder and write e.g. "images/northcharge.jpg" */
-var projects=[
-["WooCommerce Projects","North Charge","WooCommerce store, Canada","Online store for EV charging products with custom listings, cart, and checkout, built for speed and secure transactions.","https://northcharge.ca/",""],
-["WooCommerce Projects","DeGraff Stables Marketplace","WooCommerce marketplace, USA","Marketplace for online horse sales with secure checkout, installment payments, and streamlined order management.","https://degraffstablesmarketplace.com/",""],
-["WordPress Projects","Qazi & Co Solicitors","Elementor website, UK","Website for a regulated law firm covering personal injury, immigration, family law, and litigation, built for clear navigation.","https://qazisolicitors.com/",""],
-["WordPress Projects","Beep India","Government project","Knowledge hub for energy-efficient buildings with case studies, media outreach, a discussion forum, and technical resources.","https://www.beepindia.org/",""],
-["WordPress Projects","Your next project","Add category or client type","Write one or two lines about what the project does and what you built.","#",""],
-["WordPress Projects","Your next project","Add category or client type","Write one or two lines about what the project does and what you built.","#",""]
-];
-
-(function(){
-  function logo(s){
-    return '<span class="lg">'+s[1]+'<img src="'+s[2]+'" alt="'+s[0]+' logo" loading="lazy" style="position:absolute;opacity:0" onload="this.style.opacity=1;this.style.position=\'static\';this.previousSibling&&(this.parentNode.firstChild.nodeValue=\'\')"></span>';
-  }
-  document.getElementById("skillGrid").innerHTML=skills.map(function(s){
-    return '<div class="skill">'+logo(s)+s[0]+'</div>';
-  }).join("");
-  document.getElementById("chips").innerHTML=chips.map(function(c){
-    return '<span><img src="'+c[1]+'" alt="" onerror="this.remove()">'+c[0]+'</span>';
-  }).join("");
-
-  var out="",cur="",i=0;
-  projects.forEach(function(p){
-    if(p[0]!==cur){
-      if(cur)out+='</div>';
-      cur=p[0];
-      out+='<h3 class="cat"><svg class="i"><use href="#i-folder"/></svg>'+cur+'</h3><div class="grid3">';
-    }
-    var h=(i*47+170)%360;i++;
-    var shot=p[5]||(p[4].indexOf("http")===0?"https://s.wordpress.com/mshots/v1/"+encodeURIComponent(p[4])+"?w=800&h=500":"");
-    var img=shot?'<img src="'+shot+'" alt="Screenshot of '+p[1]+'" loading="lazy" onerror="this.remove()">':'';
-    out+='<article class="card proj"><div class="thumb" style="background-image:linear-gradient(135deg,hsl('+h+' 55% 32%),hsl('+((h+40)%360)+' 55% 16%))">'+p[1]+img+'</div>'
-      +'<div class="body"><span class="badge">'+p[0].split(" ")[0]+'</span><h3>'+p[1]+'</h3><p class="tag">'+p[2]+'</p><p>'+p[3]+'</p>'
-      +'<a class="btn ghost" href="'+p[4]+'" target="_blank" rel="noopener"><svg class="i"><use href="#i-link"/></svg>Visit site</a></div></article>';
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
   });
-  document.getElementById("projectList").innerHTML=out+'</div>';
-})();
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  }));
+  document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 </body>
 </html>
